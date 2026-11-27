@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="veiwport" content="width=device-width, initial-scale=1">
+        <title>Home | Harvest Table Community Pantry</title>
+        <meta name="description" content="Harvest Table is a fictional non-profit food pantry in Cedar City, Utah.">
+        <link rel="icon" href="images/favicon.png" type="images/png">
+        <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="site-header">
+            <a class="brand" href="index.html">Harvest Table</a>
+            <button class="menu-btn" aria-expanded="false" aria-controls="nav">
+                <span class="bars"></span>
+                <span class="sr">Menu</span>
+            </button>
+            <nav id="nav" aria-label="main">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="stories.html">Stories</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main id="main">
+            <section class="hero">
+                <div>
+                    <h1>Get involved</h1>
+                    <p>Two hours a week can feed a family.</p>
+                </div>
+            </section>
+            <section class="content split">
+                <figure>
+                    <img src="images/get-involved.png" alt="Volunteers working together" width="800" height="500">
+                    <figcaption>Volunteers working together.</figcaption>
+                </figure>
+                <div>
+                    <h2>Volunteer sign-up</h2>
+                    <form action="#" method="post">
+                        <fieldset>
+                            <legend>About you</legend>
+                            <p><label for="fname">First name</label><input type="text" id="fname" name="fname" required></p>
+                            <p><label for="lname">Last name</label><input type="text" id="lname" name="lname" required></p>
+                            <p><label for="email">Email</label><input type="text" id="email" name="email" required></p>
+                            <p><label for="phone">Phone</label><input type="tel" id="phone" name="phone" required></p>
+                            <p><label for="zip">ZIP code</label><input type="text" id="zip" name="zip" pattern="[0-9]{5}"></p>
+                        </fieldset>
+                        <fieldset>
+                            <legend>How you can help</legend>
+                            <p><label for="dob">Date of birth</label><input type="date" id="dob" name="dob"></p>
+                            <p><label for="start">Preferred start date</label><input type="date" id="start" name="start"></p>
+                            <p><label for="role">Role</label><select id="role" name="role">
+                                <option>Food sorting</option>
+                                <option>Delivery driver</option>
+                                <option>Garden crew</option>
+                            </select></p>
+                            <p><label for="hours">Hours per week</label><input type="number" id="hours" name="hours" min="1" max="40"></p>
+                            <p><label for="why">Why do you want to help?</label><input type="text" id="why" name="why"></p>
+                        </fieldset>
+                        <button class="btn" type="submit">Sign me up</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <section>
+                <h2>Harvest Table Community Pantry</h2>
+                <p>123 Main Street, Cedar City, Utah. A fictional non-profit created for a class project.</p>
+            </section>
+            <section>
+                <h2>Follow us</h2>
+                <ul class="social">
+                    <li><a href="https://facebook.com">Facebook</a></li>
+                    <li><a href="https://instagram.com">Instagram</a></li>
+                    <li><a href="https://x.com"></a>X</li>
+                    <li><a href="https://youtube.com">YouTube</a></li>
+                </ul>
+            </section>
+            <p class="copy">&copy; 2026 Harvest Table</p>
+        </footer>
+    </body>
+    </html>

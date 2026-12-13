@@ -3,7 +3,7 @@ const nav = document.querySelector("#nav");
 
 menuBtn.addEventListener("click", function () {
 
-    nav.classList.toggle("show-nav");
+    nav.classList.toggle("open");
 
     const expanded = menuBtn.getAttribute("aria-expanded") === "true";
     menuBtn.setAttribute("aria-expanded", !expanded);

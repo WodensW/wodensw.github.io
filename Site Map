@@ -1,0 +1,35 @@
+Harvest Table Community Pantry (fictional NPO): Site Map & Wireframes
+
+Primary #1d4e5f | Secondary #5b8c5a | Accent #f2c14e | CTA #c8372d Fonts: Fraunces (headings), Nunito Sans (body), Caveat (accent notes)
+
+Home -> About, Programs, Schedule, Stories, Get Involved (all pages share header + footer)
+
+Shared: header (logo + hamburger on mobile/tablet, full nav on desktop), footer (address, social links, copyright). Every page: hero banner, one content image (images/*.svg), footer socials.
+
+1. Home (index.html)
+
+[Header/Nav] [Hero: headline + "Volunteer today" CTA] [Image | "What we do" text + impact note] [Footer]
+
+2. About (about.html): JS show/hide
+
+[Hero] [Image | Mission text] [Team: 3 bio cards, each with a "Show bio" button revealing hidden text (js/script.js)]
+
+3. Programs (programs.html): CSS Grid
+
+[Hero] [Image | intro text] [Grid of 6 program cards: 1 col mobile, 2 tablet, 3 desktop]
+
+4. Schedule (schedule.html): Table
+
+[Hero] [Image | "Before you come" tips] [Table: Day / Time / Service / Location, with caption, scope headers, scrolls on mobile]
+
+5. Stories (stories.html): Media element
+
+[Hero] [Image | embedded video (iframe, 16:9)]
+
+6. Get Involved (get-involved.html): Form
+
+[Hero] [Image | Form] Fieldset 1 "About you": first name, last name, email, phone, ZIP (5) Fieldset 2 "How you can help": date of birth, start date, role, hours/week, why (5) [Submit button "Sign me up"] Hamburger menu JS is on every page.
+
+Responsive views
+
+Mobile: one column, hamburger. Tablet (48em): two columns, hamburger with 2-col menu. Desktop (64em): full nav bar, 3-col grid. Large (90em): larger base font, wider spacing. Print: nav/hero/video hidden, black on white, link URLs shown.

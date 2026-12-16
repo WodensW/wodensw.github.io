@@ -129,12 +129,12 @@ select:focus-visible {
 .bars::before { top: -0.45em; }
 .bars::after { top: 0.45em; }
 
-#nav {
+nav {
     width: 100%;
     display: none;
 }
 
-#nav.open {
+nav.open {
     display: block;
 }
 
